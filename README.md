@@ -24,7 +24,7 @@ score = taskAutomation * (0.45 + 0.30 * toolMaturity / 100 + 0.25 * adoption / 1
 
 While working on the project, we became a bit suspicious on the cleanliness and perfection of the data. After looking through the data source, we found out the data was AI generated. Regardless, we continued on with the project, considering that data is not empirical evidence of actual job displacement or labor-market changes. We sort of take an adversarial stance on the validity of the data in our analysis as a result. 
 
-A final report on our analysis is found in `final_report.pdf`.
+A final summary report on our analysis is found in `final_report.pdf`.
 
 ### Variables
 
@@ -32,14 +32,15 @@ The dataset includes several measures used throughout this analysis:
 
 | Variable | Description |
 |---|---|
-| `title` | Occupation title |
+| `title` | Job title |
 | `category` | Occupational category |
-| `score` | Overall AI-related occupational risk score |
+| `score` | Overall AI-related employment risk score |
 | `salary_low_usd` | Lower end of the reported salary range |
-| `sub_task_automation` | Subscore measuring potential task automation |
+| `salary_high_usd` | Higher end of the reported salary range |
+| `sub_task_automation` | Subscore measuring AI capabilities in the role's core work |
 | `sub_tool_maturity` | Subscore measuring the maturity of AI tools relevant to the occupation |
-| `sub_adoption` | Subscore measuring AI adoption |
-| `sub_agentic_exposure` | Subscore measuring exposure to agentic AI systems |
+| `sub_adoption` | Subscore measuring amount of actual imployment of AI in the role |
+| `sub_agentic_exposure` | Subscore measuring how much of the job autonomous agents could do |
 | `score_q1_2025` | Risk score for Q1 2025 |
 | `score_q3_2025` | Risk score for Q3 2025 |
 | `score_q1_2026` | Risk score for Q1 2026 |
@@ -85,7 +86,7 @@ The `*_maker.R` scripts are responsible for creating the intermediate datasets a
 
 # How to use the repo
 
-## 1. Clone the repository
+## 1. Clone the repository and download data
 
 Open terminal and clone the repository:
 
@@ -97,6 +98,12 @@ Navigate into the project directory:
 
 ```bash
 cd 611-data-science-project
+```
+
+The data can be found here: 
+
+```bash
+https://github.com/Jott2121/ai-career-threat-index/tree/main
 ```
 
 All subsequent commands should be run from the root of this project directory.
